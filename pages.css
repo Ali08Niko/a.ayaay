@@ -789,3 +789,125 @@ img.sticker.sticker-top {
 
 /* touch screens have no hover, so keep the label visible */
 @media (hover: none) { .work-open { opacity: 1; transform: none; } }
+
+/* MUSICALS SECTION */
+.page-body h2 {
+    font: 800 clamp(22px, 3.6vw, 32px)/1.15 'Orbitron', sans-serif;
+    letter-spacing: -1px;
+    margin: 0 0 10px;
+    text-shadow: 3px 3px 0 #4a1d70;
+}
+
+.musical-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.ticket {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: var(--panel-2, #1b1028);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--gold, #ffd24a);
+    transition: transform .2s, box-shadow .2s;
+}
+
+.ticket:hover {
+    transform: translateY(-5px) rotate(-.6deg);
+    box-shadow: 0 8px 28px rgba(163, 76, 255, .3);
+}
+
+.musical-poster {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    font: 9px/1.6 'Silkscreen', sans-serif;
+    color: var(--lavender);
+    background: repeating-linear-gradient(135deg, #2a173a 0 10px, #1b1028 10px 20px);
+}
+
+.musical-poster img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ticket-body { padding: 16px 16px 14px; }
+.ticket-body h3 { margin: 0 0 8px; font: 12px/1.4 'Silkscreen', sans-serif; }
+.ticket-fav { margin: 0 0 6px; font: 8px 'Silkscreen', sans-serif; color: var(--purple-bright); }
+.ticket-fav b { color: var(--white); font-weight: 700; }
+.ticket-body p { margin: 0 0 8px; font-size: 12.5px; line-height: 1.6; color: #c8bbd3; }
+.ticket-body .stars { margin: 6px 0 0; color: var(--gold, #ffd24a); letter-spacing: 3px; font-size: 14px; }
+
+.ticket-stub {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 16px;
+    border-top: 2px dashed var(--purple);
+    font: 8px 'Silkscreen', sans-serif;
+    color: var(--muted);
+}
+
+/* notches on the ticket sides */
+.ticket::before,
+.ticket::after {
+    content: "";
+    position: absolute;
+    bottom: 33px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--bg, #0a0710);
+    border: 1px solid var(--line);
+}
+.ticket::before { left: -10px; }
+.ticket::after  { right: -10px; }
+
+/* dream setlist */
+.setlist-card {
+    margin-top: 22px;
+    padding: 24px;
+    background: var(--panel-2, #1b1028);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--purple);
+}
+
+.setlist { list-style: none; margin: 14px 0 0; padding: 0; counter-reset: set; }
+
+.setlist li {
+    counter-increment: set;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 9px 0 9px 44px;
+    border-bottom: 1px dashed var(--line);
+}
+
+.setlist li::before {
+    content: counter(set);
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    background: var(--purple);
+    color: #160b20;
+    font: 11px 'Silkscreen', sans-serif;
+    transform: skewX(-10deg);
+}
+
+.setlist small { font: 8px 'Silkscreen', sans-serif; color: var(--purple-bright); }
+.setlist b { font: 600 14px 'Space Grotesk', sans-serif; }
+
+@media (max-width: 900px) { .musical-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .musical-grid { grid-template-columns: 1fr; } }
