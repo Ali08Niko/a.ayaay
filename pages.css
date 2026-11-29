@@ -960,3 +960,21 @@ img.sticker.sticker-top {
         grid-template-columns: 1fr; 
     } 
 }
+
+.visitor-counter { 
+    display: inline-flex; 
+    align-items: center; 
+    gap: 8px;
+    font: 9px 'Silkscreen', sans-serif; 
+    letter-spacing: 1px; 
+    color: var(--muted); 
+}
+.visitor-counter b { 
+    padding: 5px 9px; 
+    background: #0a0710; 
+    border: 1px solid var(--purple); 
+    color: var(--gold, #ffd24a); 
+    font: 700 12px 'Orbitron', sans-serif; 
+    letter-spacing: 3px; 
+    text-shadow: 0 0 8px rgba(255, 210, 74, .5); 
+}
