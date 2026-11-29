@@ -780,12 +780,27 @@ img.sticker.sticker-top {
     box-shadow: 0 8px 28px rgba(163, 76, 255, .3);
 }
 
-.work-card:hover .work-thumb img { transform: scale(1.07); }
-.work-card:hover .work-open,
-.work-card:focus-visible .work-open { opacity: 1; transform: none; }
+.work-card:hover .work-thumb img { 
+    transform: scale(1.07); 
+}
 
-.work-card h3 { margin: 12px 0 4px; font: 11px 'Silkscreen', sans-serif; }
-.work-card p  { margin: 0; font-size: 12px; line-height: 1.6; color: var(--muted); }
+.work-card:hover .work-open,
+.work-card:focus-visible .work-open { 
+    opacity: 1; 
+    transform: none; 
+}
+
+.work-card h3 { 
+    margin: 12px 0 4px; 
+    font: 11px 'Silkscreen', sans-serif;
+}
+
+.work-card p  { 
+    margin: 0; 
+    font-size: 12px; 
+    line-height: 1.6; 
+    color: var(--muted); 
+}
 
 /* touch screens have no hover, so keep the label visible */
 @media (hover: none) { .work-open { opacity: 1; transform: none; } }
@@ -840,12 +855,34 @@ img.sticker.sticker-top {
     object-fit: cover;
 }
 
-.ticket-body { padding: 16px 16px 14px; }
-.ticket-body h3 { margin: 0 0 8px; font: 12px/1.4 'Silkscreen', sans-serif; }
-.ticket-fav { margin: 0 0 6px; font: 8px 'Silkscreen', sans-serif; color: var(--purple-bright); }
-.ticket-fav b { color: var(--white); font-weight: 700; }
-.ticket-body p { margin: 0 0 8px; font-size: 12.5px; line-height: 1.6; color: #c8bbd3; }
-.ticket-body .stars { margin: 6px 0 0; color: var(--gold, #ffd24a); letter-spacing: 3px; font-size: 14px; }
+.ticket-body { 
+    padding: 16px 16px 14px; 
+}
+.ticket-body h3 { 
+    margin: 0 0 8px; 
+    font: 12px/1.4 'Silkscreen', sans-serif; 
+}
+.ticket-fav { 
+    margin: 0 0 6px; 
+    font: 8px 'Silkscreen', sans-serif; 
+    color: var(--purple-bright); 
+}
+.ticket-fav b { 
+    color: var(--white); 
+    font-weight: 700; 
+}
+.ticket-body p { 
+    margin: 0 0 8px; 
+    font-size: 12.5px; 
+    line-height: 1.6; 
+    color: #c8bbd3; 
+}
+.ticket-body .stars { 
+    margin: 6px 0 0; 
+    color: var(--gold, #ffd24a); 
+    letter-spacing: 3px; 
+    font-size: 14px; 
+}
 
 .ticket-stub {
     display: flex;
@@ -906,8 +943,20 @@ img.sticker.sticker-top {
     transform: skewX(-10deg);
 }
 
-.setlist small { font: 8px 'Silkscreen', sans-serif; color: var(--purple-bright); }
-.setlist b { font: 600 14px 'Space Grotesk', sans-serif; }
+.setlist small { 
+    font: 8px 'Silkscreen', sans-serif; color: var(--purple-bright); 
+}
+.setlist b { 
+    font: 600 14px 'Space Grotesk', sans-serif; 
+}
 
-@media (max-width: 900px) { .musical-grid { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 560px) { .musical-grid { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { 
+    .musical-grid { 
+        grid-template-columns: 1fr 1fr; 
+    } 
+}
+@media (max-width: 560px) { 
+    .musical-grid { 
+        grid-template-columns: 1fr; 
+    } 
+}
