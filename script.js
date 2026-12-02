@@ -132,3 +132,28 @@ if (menuToggle && navLinks) {
         startX = null;
     });
 })();
+
+// KNOWING MYSELF TABS
+document.querySelectorAll(".kt").forEach(box => {
+    const tabs = [...box.querySelectorAll(".kt-tab")];
+    const panels = [...box.querySelectorAll(".kt-panel")];
+
+    function show(i, focus) {
+        tabs.forEach((t, j) => {
+            t.classList.toggle("active", i === j);
+            t.setAttribute("aria-selected", String(i === j));
+            t.tabIndex = i === j ? 0 : -1;
+        });
+        panels.forEach((p, j) => { p.hidden = i !== j; });
+        if (focus) tabs[i].focus();
+    }
+
+    tabs.forEach((t, i) => {
+        t.addEventListener("click", () => show(i));
+        t.addEventListener("keydown", e => {
+            if (e.key === "ArrowRight") show((i + 1) % tabs.length, true);
+            if (e.key === "ArrowLeft") show((i - 1 + tabs.length) % tabs.length, true);
+        });
+    });
+    show(0);
+});
